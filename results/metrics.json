@@ -1,0 +1,217 @@
+{
+  "runtime_seconds": 562.3,
+  "data": {
+    "suppliers": 300,
+    "products": 60,
+    "approved_pairs": 294,
+    "quarters": 24,
+    "test_quarters": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4"
+    ],
+    "disruptions": 399,
+    "recalls": 1979,
+    "regional_estimate": [
+      0.027083333333333334,
+      0.13535256410256408
+    ]
+  },
+  "risk": {
+    "n_test_rows": 1058,
+    "test_positive_rate": 0.04914933837429111,
+    "gbm_roc_auc": 0.7589272059948005,
+    "gbm_pr_auc": 0.1758756084825282,
+    "logistic_roc_auc": 0.7468076158434012,
+    "logistic_pr_auc": 0.14617571572030444,
+    "rule_roc_auc": 0.5114122954580211,
+    "rule_pr_auc": 0.05027105495765889,
+    "gbm_brier": 0.043821641032891774,
+    "constant_brier": 0.04673368091166056,
+    "mean_predicted": 0.05498548671999598,
+    "top10pct_hit_rate": 0.18095238095238095
+  },
+  "risk_robustness": [
+    {
+      "seed": 7,
+      "gbm_roc_auc": 0.7589,
+      "gbm_pr_auc": 0.1759,
+      "logistic_roc_auc": 0.7468,
+      "logistic_pr_auc": 0.1462,
+      "rule_roc_auc": 0.5114,
+      "rule_pr_auc": 0.0503,
+      "test_positive_rate": 0.0491
+    },
+    {
+      "seed": 8,
+      "gbm_roc_auc": 0.6634,
+      "gbm_pr_auc": 0.1297,
+      "logistic_roc_auc": 0.6793,
+      "logistic_pr_auc": 0.12,
+      "rule_roc_auc": 0.5749,
+      "rule_pr_auc": 0.0703,
+      "test_positive_rate": 0.0589
+    },
+    {
+      "seed": 9,
+      "gbm_roc_auc": 0.6681,
+      "gbm_pr_auc": 0.1695,
+      "logistic_roc_auc": 0.6896,
+      "logistic_pr_auc": 0.1639,
+      "rule_roc_auc": 0.6146,
+      "rule_pr_auc": 0.0702,
+      "test_positive_rate": 0.0525
+    },
+    {
+      "seed": 10,
+      "gbm_roc_auc": 0.6446,
+      "gbm_pr_auc": 0.1126,
+      "logistic_roc_auc": 0.6203,
+      "logistic_pr_auc": 0.1084,
+      "rule_roc_auc": 0.5156,
+      "rule_pr_auc": 0.056,
+      "test_positive_rate": 0.0543
+    },
+    {
+      "seed": 11,
+      "gbm_roc_auc": 0.7256,
+      "gbm_pr_auc": 0.1102,
+      "logistic_roc_auc": 0.7238,
+      "logistic_pr_auc": 0.1411,
+      "rule_roc_auc": 0.569,
+      "rule_pr_auc": 0.0516,
+      "test_positive_rate": 0.0435
+    }
+  ],
+  "policies": [
+    {
+      "policy": "cheapest_single",
+      "annual_expected_cost": 32966585.82487,
+      "fill_rate_units": 0.95503,
+      "unmet_share_mean": 0.03731,
+      "cvar95_unmet_share": 0.08438,
+      "p_any_critical_below_80": 0.84312,
+      "suppliers_per_product": 1.7375,
+      "share_volume_india_china": 0.65702,
+      "realized_annual_cost": 30946227.93508,
+      "realized_fill_rate": 0.95573,
+      "worst_quarter_realized_fill": 0.91108,
+      "mean_solve_seconds": 0.0,
+      "max_optimality_gap": NaN
+    },
+    {
+      "policy": "dual_70_30",
+      "annual_expected_cost": 30594026.16662,
+      "fill_rate_units": 0.97026,
+      "unmet_share_mean": 0.02359,
+      "cvar95_unmet_share": 0.05478,
+      "p_any_critical_below_80": 0.70688,
+      "suppliers_per_product": 2.0125,
+      "share_volume_india_china": 0.62043,
+      "realized_annual_cost": 30245800.13539,
+      "realized_fill_rate": 0.96927,
+      "worst_quarter_realized_fill": 0.94516,
+      "mean_solve_seconds": 0.0,
+      "max_optimality_gap": NaN
+    },
+    {
+      "policy": "milp_flat_risk",
+      "annual_expected_cost": 28584465.13791,
+      "fill_rate_units": 0.97584,
+      "unmet_share_mean": 0.02403,
+      "cvar95_unmet_share": 0.06122,
+      "p_any_critical_below_80": 0.55325,
+      "suppliers_per_product": 1.79583,
+      "share_volume_india_china": 0.60779,
+      "realized_annual_cost": 28680342.94949,
+      "realized_fill_rate": 0.97764,
+      "worst_quarter_realized_fill": 0.93673,
+      "mean_solve_seconds": 5.0,
+      "max_optimality_gap": 0.0
+    },
+    {
+      "policy": "milp_expected_cost",
+      "annual_expected_cost": 27900203.03363,
+      "fill_rate_units": 0.98519,
+      "unmet_share_mean": 0.01728,
+      "cvar95_unmet_share": 0.04755,
+      "p_any_critical_below_80": 0.45462,
+      "suppliers_per_product": 1.775,
+      "share_volume_india_china": 0.49945,
+      "realized_annual_cost": 27181536.27362,
+      "realized_fill_rate": 0.99555,
+      "worst_quarter_realized_fill": 0.9906,
+      "mean_solve_seconds": 6.65,
+      "max_optimality_gap": 0.0
+    },
+    {
+      "policy": "milp_cvar",
+      "annual_expected_cost": 28085570.78255,
+      "fill_rate_units": 0.99168,
+      "unmet_share_mean": 0.00838,
+      "cvar95_unmet_share": 0.02927,
+      "p_any_critical_below_80": 0.24775,
+      "suppliers_per_product": 2.11667,
+      "share_volume_india_china": 0.49708,
+      "realized_annual_cost": 27403555.59443,
+      "realized_fill_rate": 0.99672,
+      "worst_quarter_realized_fill": 0.99402,
+      "mean_solve_seconds": 45.1,
+      "max_optimality_gap": 0.0427
+    }
+  ],
+  "headline": {
+    "cost_change_vs_cheapest_single": -0.14805946446056883,
+    "tail_unmet_change_vs_cheapest_single": -0.6531415474173871,
+    "cost_of_resilience_vs_risk_neutral": 0.006643956988097832,
+    "tail_unmet_change_vs_risk_neutral": -0.3844522920804382
+  },
+  "settings": {
+    "seed": 7,
+    "n_suppliers": 300,
+    "n_products": 60,
+    "n_quarters": 24,
+    "test_quarters": 4,
+    "countries": [
+      "US",
+      "India",
+      "China",
+      "EU"
+    ],
+    "country_mix": [
+      0.35,
+      0.3,
+      0.15,
+      0.2
+    ],
+    "fixed_cost": 4000.0,
+    "min_share": 0.15,
+    "flex_share": 0.3,
+    "flex_premium": 1.15,
+    "spot_share": 0.25,
+    "spot_multiple": 2.5,
+    "penalty_multiple": 4.0,
+    "critical_penalty_multiple": 10.0,
+    "n_scenarios": 100,
+    "cvar_alpha": 0.95,
+    "cvar_target": 0.012,
+    "frontier_targets": [
+      0.03,
+      0.022,
+      0.017,
+      0.014,
+      0.012,
+      0.01
+    ],
+    "time_limit": 60,
+    "mip_gap": 0.002,
+    "n_eval_futures": 2000,
+    "critical_classes": [
+      "anti-infective",
+      "oncology",
+      "anesthesia",
+      "cardiovascular"
+    ]
+  }
+}

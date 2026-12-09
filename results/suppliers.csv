@@ -1,0 +1,301 @@
+supplier_id,name,country,n_products_marketed,sterile_share,price_index
+S000,Apex Beacon Biologics,China,153,0.243,0.929
+S001,Apex Biologics,India,30,0.372,0.895
+S002,Apex Evergreen Generics,India,12,0.037,0.973
+S003,Apex Falcon Pharma,India,41,0.049,0.9
+S004,Apex Generics,US,9,0.002,1.084
+S005,Apex Healthcare,EU,57,0.128,0.915
+S006,Apex Pharma,India,61,0.218,0.94
+S007,Apex Solace Pharma,India,14,0.536,1.022
+S008,Apex Vireo Healthcare,India,13,0.127,0.855
+S009,Atlas Biologics,China,26,0.273,0.881
+S010,Atlas Generics,India,22,0.544,1.145
+S011,Atlas Harbor Pharma,EU,10,0.169,1.01
+S012,Atlas Healthcare,EU,35,0.217,1.097
+S013,Atlas Labs,India,5,0.484,0.846
+S014,Atlas Life Sciences,US,16,0.387,0.84
+S015,Atlas Nova Pharmaceuticals,China,16,0.241,1.006
+S016,Atlas Pharma,EU,18,0.391,0.947
+S017,Atlas Pharmaceuticals,US,28,0.636,1.0
+S018,Atlas Solace Generics,China,9,0.17,0.857
+S019,Atlas Sterling Labs,EU,36,0.093,0.912
+S020,Aurora Biologics,EU,19,0.525,0.851
+S021,Aurora Falcon Generics,US,13,0.397,1.055
+S022,Aurora Generics,US,8,0.137,0.854
+S023,Aurora Harbor Biologics,EU,9,0.198,1.069
+S024,Aurora Labs,US,30,0.053,0.988
+S025,Aurora Orion Pharma,US,10,0.431,0.919
+S026,Aurora Pharma,India,23,0.15,0.811
+S027,Aurora Sterling Life Sciences,India,54,0.228,0.988
+S028,Beacon Beacon Life Sciences,China,53,0.513,0.991
+S029,Beacon Crescent Biologics,US,84,0.848,1.034
+S030,Beacon Generics,EU,17,0.255,0.948
+S031,Beacon Healthcare,US,10,0.164,0.909
+S032,Beacon Labs,China,52,0.082,0.995
+S033,Beacon Life Sciences,US,29,0.371,0.941
+S034,Beacon Nova Life Sciences,India,57,0.363,0.947
+S035,Beacon Orion Pharmaceuticals,US,22,0.01,0.935
+S036,Beacon Pharma,US,61,0.747,0.969
+S037,Beacon Pharmaceuticals,US,45,0.382,0.935
+S038,Cedar Biologics,China,40,0.456,0.895
+S039,Cedar Crescent Biologics,India,34,0.79,0.889
+S040,Cedar Crescent Life Sciences,US,31,0.547,0.968
+S041,Cedar Labs,EU,27,0.2,0.888
+S042,Cedar Life Sciences,EU,27,0.176,1.077
+S043,Cedar Meridian Pharma,EU,51,0.124,0.921
+S044,Cedar Pharma,US,15,0.508,1.066
+S045,Cedar Pharmaceuticals,India,98,0.237,0.91
+S046,Cedar Ridge Pharmaceuticals,US,20,0.157,1.093
+S047,Cedar Tidal Life Sciences,US,51,0.444,1.124
+S048,Cedar Vireo Healthcare,US,21,0.139,1.001
+S049,Cobalt Biologics,India,18,0.23,1.063
+S050,Cobalt Healthcare,US,127,0.322,0.996
+S051,Cobalt Life Sciences,US,17,0.539,1.051
+S052,Cobalt Northstar Pharmaceuticals,EU,8,0.066,0.911
+S053,Cobalt Pharma,India,13,0.061,0.951
+S054,Cobalt Pharmaceuticals,US,17,0.032,1.009
+S055,Cobalt Pioneer Biologics,China,142,0.278,1.017
+S056,Cobalt Ridge Life Sciences,US,26,0.098,1.048
+S057,Cobalt Sterling Labs,India,49,0.148,1.044
+S058,Crescent Apex Healthcare,US,10,0.413,1.087
+S059,Crescent Biologics,India,30,0.547,0.923
+S060,Crescent Evergreen Pharma,India,39,0.792,0.966
+S061,Crescent Generics,India,104,0.54,1.021
+S062,Crescent Granite Pharma,India,13,0.738,0.969
+S063,Crescent Halcyon Pharma,China,37,0.454,0.962
+S064,Crescent Northstar Pharmaceuticals,EU,28,0.584,0.969
+S065,Crescent Pharma,US,10,0.535,0.874
+S066,Crescent Pharmaceuticals,US,22,0.902,0.992
+S067,Crescent Pioneer Labs,US,18,0.18,1.061
+S068,Crescent Ridge Pharma,EU,4,0.379,1.056
+S069,Crescent Vantage Labs,EU,36,0.491,1.062
+S070,Evergreen Biologics,US,35,0.1,1.131
+S071,Evergreen Evergreen Labs,EU,16,0.281,0.882
+S072,Evergreen Generics,US,8,0.314,1.032
+S073,Evergreen Granite Pharmaceuticals,India,78,0.083,0.94
+S074,Evergreen Harbor Life Sciences,India,28,0.225,1.032
+S075,Evergreen Healthcare,EU,52,0.612,1.019
+S076,Evergreen Pharma,US,73,0.669,0.899
+S077,Evergreen Pharmaceuticals,US,15,0.3,1.031
+S078,Evergreen Pioneer Biologics,India,44,0.402,0.96
+S079,Falcon Biologics,US,18,0.13,1.106
+S080,Falcon Crescent Biologics,US,21,0.23,0.929
+S081,Falcon Evergreen Healthcare,India,21,0.147,1.002
+S082,Falcon Halcyon Pharma,EU,22,0.403,1.085
+S083,Falcon Healthcare,China,57,0.111,1.032
+S084,Falcon Labs,EU,24,0.133,1.083
+S085,Falcon Life Sciences,China,19,0.574,0.877
+S086,Falcon Lumen Healthcare,China,18,0.43,0.783
+S087,Falcon Pharma,EU,29,0.432,1.048
+S088,Falcon Zenith Generics,China,11,0.224,0.928
+S089,Granite Atlas Pharma,China,15,0.637,0.955
+S090,Granite Atlas Pharmaceuticals,US,21,0.599,1.07
+S091,Granite Biologics,US,14,0.429,1.042
+S092,Granite Falcon Pharma,China,20,0.869,0.95
+S093,Granite Generics,US,14,0.135,1.082
+S094,Granite Healthcare,EU,124,0.629,0.876
+S095,Granite Labs,India,68,0.364,1.09
+S096,Granite Life Sciences,US,32,0.305,0.929
+S097,Granite Pharma,EU,21,0.546,0.991
+S098,Granite Pharmaceuticals,US,146,0.49,0.976
+S099,Halcyon Atlas Pharma,India,29,0.402,0.865
+S100,Halcyon Biologics,US,21,0.179,0.933
+S101,Halcyon Cedar Labs,EU,28,0.8,0.958
+S102,Halcyon Evergreen Pharmaceuticals,India,28,0.436,0.927
+S103,Halcyon Healthcare,EU,73,0.226,1.036
+S104,Halcyon Labs,US,22,0.201,1.1
+S105,Halcyon Life Sciences,EU,135,0.136,0.883
+S106,Halcyon Lumen Life Sciences,China,11,0.274,0.809
+S107,Halcyon Pharmaceuticals,India,40,0.082,0.902
+S108,Halcyon Vireo Biologics,EU,10,0.439,0.929
+S109,Harbor Evergreen Generics,India,105,0.149,1.03
+S110,Harbor Generics,India,17,0.81,0.98
+S111,Harbor Healthcare,China,21,0.702,1.018
+S112,Harbor Labs,EU,48,0.015,1.0
+S113,Harbor Life Sciences,US,64,0.137,0.935
+S114,Harbor Lumen Labs,China,9,0.09,1.0
+S115,Harbor Meridian Biologics,US,17,0.61,0.97
+S116,Harbor Northstar Life Sciences,India,8,0.007,1.079
+S117,Harbor Pharma,China,25,0.874,0.927
+S118,Juniper Apex Biologics,US,20,0.775,1.029
+S119,Juniper Apex Labs,China,17,0.253,0.999
+S120,Juniper Aurora Pharmaceuticals,US,13,0.82,1.049
+S121,Juniper Biologics,EU,16,0.154,0.858
+S122,Juniper Healthcare,India,12,0.155,1.021
+S123,Juniper Keystone Healthcare,India,34,0.144,0.943
+S124,Juniper Labs,China,81,0.328,0.958
+S125,Juniper Life Sciences,India,6,0.603,0.884
+S126,Juniper Pharma,China,20,0.363,0.736
+S127,Juniper Pharmaceuticals,US,16,0.366,1.009
+S128,Juniper Ridge Biologics,India,33,0.209,0.93
+S129,Keystone Aurora Biologics,India,11,0.763,1.002
+S130,Keystone Biologics,EU,20,0.295,0.901
+S131,Keystone Crescent Labs,US,10,0.267,1.086
+S132,Keystone Generics,India,40,0.238,0.859
+S133,Keystone Healthcare,India,24,0.136,0.801
+S134,Keystone Labs,India,19,0.061,0.988
+S135,Keystone Life Sciences,US,30,0.279,1.011
+S136,Keystone Northstar Life Sciences,India,18,0.224,0.897
+S137,Keystone Pharma,US,7,0.548,0.891
+S138,Keystone Pharmaceuticals,US,36,0.175,1.062
+S139,Keystone Vantage Generics,EU,28,0.293,0.889
+S140,Keystone Vireo Pharma,US,19,0.425,1.064
+S141,Lumen Apex Pharma,India,51,0.511,0.977
+S142,Lumen Biologics,China,62,0.562,0.939
+S143,Lumen Evergreen Pharmaceuticals,China,10,0.568,0.933
+S144,Lumen Falcon Pharma,India,12,0.791,0.988
+S145,Lumen Generics,EU,83,0.128,1.056
+S146,Lumen Healthcare,India,74,0.387,1.053
+S147,Lumen Keystone Pharma,India,12,0.619,0.849
+S148,Lumen Labs,EU,9,0.491,0.909
+S149,Lumen Life Sciences,China,13,0.356,0.906
+S150,Lumen Lumen Generics,India,15,0.081,0.847
+S151,Lumen Orion Generics,India,7,0.496,0.969
+S152,Lumen Pharma,India,23,0.114,0.932
+S153,Lumen Ridge Biologics,India,8,0.176,0.93
+S154,Lumen Sterling Life Sciences,China,9,0.88,1.003
+S155,Meridian Apex Healthcare,India,48,0.739,1.0
+S156,Meridian Apex Pharmaceuticals,India,13,0.238,0.892
+S157,Meridian Aurora Healthcare,China,21,0.484,0.939
+S158,Meridian Biologics,India,37,0.381,1.075
+S159,Meridian Cedar Pharma,US,44,0.117,0.951
+S160,Meridian Cobalt Labs,EU,17,0.24,0.979
+S161,Meridian Generics,India,23,0.208,0.894
+S162,Meridian Keystone Pharmaceuticals,EU,12,0.077,1.051
+S163,Meridian Labs,China,99,0.062,0.914
+S164,Meridian Life Sciences,India,38,0.713,0.932
+S165,Meridian Lumen Generics,China,9,0.458,0.936
+S166,Meridian Northstar Healthcare,US,22,0.628,0.979
+S167,Meridian Pharmaceuticals,India,40,0.195,1.0
+S168,Meridian Sterling Biologics,EU,33,0.532,0.951
+S169,Meridian Sterling Pharma,India,106,0.403,0.909
+S170,Meridian Zenith Generics,India,71,0.891,0.838
+S171,Northstar Biologics,China,14,0.111,1.072
+S172,Northstar Evergreen Healthcare,China,21,0.316,0.953
+S173,Northstar Generics,India,8,0.267,0.969
+S174,Northstar Healthcare,India,27,0.74,0.897
+S175,Northstar Life Sciences,US,25,0.082,0.985
+S176,Northstar Northstar Biologics,US,231,0.337,1.081
+S177,Northstar Orion Healthcare,US,24,0.963,0.932
+S178,Northstar Pharma,India,5,0.345,0.947
+S179,Northstar Pharmaceuticals,EU,13,0.02,1.073
+S180,Northstar Pioneer Healthcare,India,24,0.18,0.846
+S181,Northstar Tidal Biologics,India,8,0.411,0.865
+S182,Northstar Tidal Healthcare,India,11,0.665,1.007
+S183,Nova Biologics,India,16,0.471,0.883
+S184,Nova Generics,EU,29,0.13,1.042
+S185,Nova Healthcare,EU,19,0.306,0.929
+S186,Nova Labs,India,11,0.772,1.004
+S187,Nova Life Sciences,US,43,0.613,1.076
+S188,Nova Pharma,EU,14,0.551,1.038
+S189,Nova Pharmaceuticals,India,15,0.631,0.976
+S190,Nova Ridge Biologics,China,8,0.369,0.885
+S191,Nova Summit Labs,US,12,0.898,1.023
+S192,Orion Apex Labs,EU,38,0.928,1.033
+S193,Orion Atlas Biologics,US,7,0.046,1.031
+S194,Orion Biologics,India,21,0.279,1.201
+S195,Orion Generics,US,40,0.696,1.022
+S196,Orion Halcyon Pharmaceuticals,India,16,0.671,1.099
+S197,Orion Labs,EU,27,0.708,1.018
+S198,Orion Life Sciences,EU,9,0.132,0.911
+S199,Orion Lumen Biologics,India,67,0.42,0.984
+S200,Orion Pharma,China,56,0.53,0.927
+S201,Orion Pharmaceuticals,India,27,0.026,0.99
+S202,Orion Vireo Biologics,India,6,0.654,0.974
+S203,Orion Vireo Generics,India,10,0.563,1.014
+S204,Orion Vireo Pharmaceuticals,US,50,0.367,1.105
+S205,Pioneer Biologics,US,96,0.53,1.113
+S206,Pioneer Generics,China,28,0.104,0.83
+S207,Pioneer Labs,China,64,0.096,0.888
+S208,Pioneer Pharma,US,14,0.098,0.968
+S209,Pioneer Pharmaceuticals,China,19,0.306,0.927
+S210,Pioneer Sterling Life Sciences,EU,22,0.404,0.995
+S211,Pioneer Tidal Labs,India,31,0.365,0.989
+S212,Pioneer Zenith Labs,US,7,0.16,0.911
+S213,Ridge Aurora Life Sciences,China,49,0.511,0.819
+S214,Ridge Beacon Life Sciences,US,68,0.007,0.994
+S215,Ridge Biologics,India,9,0.692,0.992
+S216,Ridge Crescent Labs,India,8,0.142,0.988
+S217,Ridge Harbor Life Sciences,India,30,0.174,0.843
+S218,Ridge Healthcare,US,13,0.425,0.987
+S219,Ridge Labs,India,4,0.489,0.912
+S220,Ridge Life Sciences,India,44,0.163,0.848
+S221,Ridge Pharma,India,25,0.126,0.843
+S222,Ridge Pharmaceuticals,US,15,0.464,0.907
+S223,Ridge Sterling Biologics,EU,137,0.763,1.044
+S224,Ridge Summit Labs,US,25,0.557,0.847
+S225,Ridge Tidal Healthcare,US,12,0.333,0.989
+S226,Solace Biologics,US,24,0.177,0.929
+S227,Solace Crescent Pharmaceuticals,US,10,0.025,0.987
+S228,Solace Generics,India,12,0.185,1.002
+S229,Solace Halcyon Pharma,China,30,0.005,1.001
+S230,Solace Healthcare,China,14,0.591,0.928
+S231,Solace Labs,US,15,0.034,0.947
+S232,Solace Life Sciences,US,92,0.315,1.028
+S233,Solace Pharma,US,46,0.341,1.087
+S234,Solace Pharmaceuticals,China,43,0.317,1.113
+S235,Solace Ridge Biologics,India,34,0.466,0.918
+S236,Solace Sterling Biologics,EU,33,0.4,1.125
+S237,Solace Tidal Biologics,China,77,0.064,0.887
+S238,Solace Vireo Healthcare,India,22,0.363,0.873
+S239,Solace Vireo Pharma,China,109,0.443,0.714
+S240,Sterling Generics,China,11,0.154,0.875
+S241,Sterling Harbor Biologics,US,18,0.565,1.065
+S242,Sterling Labs,US,8,0.459,1.053
+S243,Sterling Life Sciences,India,17,0.205,1.171
+S244,Sterling Pharma,India,34,0.201,0.975
+S245,Sterling Pharmaceuticals,US,76,0.838,1.053
+S246,Sterling Zenith Life Sciences,India,13,0.676,0.885
+S247,Summit Biologics,India,22,0.593,0.829
+S248,Summit Falcon Healthcare,US,17,0.035,0.937
+S249,Summit Generics,US,12,0.278,0.915
+S250,Summit Healthcare,US,9,0.902,0.841
+S251,Summit Keystone Pharmaceuticals,US,23,0.219,0.888
+S252,Summit Life Sciences,EU,6,0.393,1.116
+S253,Summit Meridian Biologics,US,24,0.065,1.031
+S254,Summit Pharma,US,22,0.344,1.047
+S255,Summit Pharmaceuticals,US,13,0.589,0.863
+S256,Summit Solace Life Sciences,India,10,0.556,0.905
+S257,Summit Vantage Biologics,US,8,0.045,0.958
+S258,Summit Zenith Generics,India,110,0.24,1.026
+S259,Tidal Biologics,US,8,0.35,0.987
+S260,Tidal Cobalt Generics,US,84,0.737,1.016
+S261,Tidal Cobalt Life Sciences,China,36,0.846,0.971
+S262,Tidal Generics,US,16,0.29,1.032
+S263,Tidal Healthcare,India,9,0.641,0.922
+S264,Tidal Labs,India,53,0.495,0.935
+S265,Tidal Life Sciences,India,97,0.56,0.911
+S266,Tidal Meridian Healthcare,EU,11,0.398,0.96
+S267,Tidal Meridian Life Sciences,US,17,0.038,1.058
+S268,Tidal Pharma,EU,54,0.757,0.961
+S269,Tidal Pharmaceuticals,EU,29,0.08,1.023
+S270,Vantage Aurora Labs,China,124,0.065,0.895
+S271,Vantage Crescent Labs,US,14,0.642,0.97
+S272,Vantage Generics,China,35,0.261,0.991
+S273,Vantage Granite Pharmaceuticals,India,9,0.087,1.025
+S274,Vantage Healthcare,China,134,0.372,1.026
+S275,Vantage Labs,US,12,0.292,0.97
+S276,Vantage Life Sciences,EU,5,0.083,1.081
+S277,Vantage Nova Pharma,EU,20,0.442,0.862
+S278,Vantage Pharmaceuticals,US,20,0.473,0.982
+S279,Vantage Solace Biologics,US,115,0.003,1.104
+S280,Vantage Summit Healthcare,US,17,0.475,1.063
+S281,Vireo Biologics,EU,22,0.848,0.994
+S282,Vireo Generics,EU,36,0.042,1.043
+S283,Vireo Halcyon Healthcare,EU,86,0.013,1.069
+S284,Vireo Healthcare,India,21,0.627,0.943
+S285,Vireo Juniper Biologics,China,53,0.099,0.975
+S286,Vireo Labs,China,34,0.243,0.923
+S287,Vireo Life Sciences,India,17,0.39,1.03
+S288,Vireo Pharma,EU,24,0.126,0.96
+S289,Vireo Pharmaceuticals,India,23,0.181,0.981
+S290,Vireo Ridge Labs,US,11,0.261,0.936
+S291,Vireo Tidal Biologics,India,62,0.359,0.967
+S292,Vireo Tidal Generics,US,8,0.124,1.032
+S293,Zenith Apex Pharma,China,60,0.447,1.01
+S294,Zenith Generics,China,49,0.074,1.041
+S295,Zenith Healthcare,India,20,0.736,0.941
+S296,Zenith Labs,EU,12,0.13,0.986
+S297,Zenith Life Sciences,China,18,0.209,0.955
+S298,Zenith Summit Generics,US,33,0.379,1.042
+S299,Zenith Summit Pharma,US,41,0.213,0.967

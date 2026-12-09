@@ -1,0 +1,61 @@
+product_id,generic_name,dosage_form,ther_class,sterile,critical,demand,ref_price
+P000,Haloperidol,injection,central nervous system,1,0,55400,0.96
+P001,Acetaminophen,tablet,analgesic,0,0,286300,0.055
+P002,Lisinopril,tablet,cardiovascular,0,1,79900,0.651
+P003,Carboplatin,injection,oncology,1,1,24400,0.806
+P004,Cefazolin,injection,anti-infective,1,1,84600,4.971
+P005,Levothyroxine,tablet,endocrine,0,0,28700,0.104
+P006,Famotidine,tablet,gastrointestinal,0,0,130300,1.245
+P007,Methotrexate,injection,oncology,1,1,45800,0.23
+P008,Norepinephrine,injection,cardiovascular,1,1,191300,1.152
+P009,Montelukast,tablet,respiratory,0,0,147100,0.355
+P010,Insulin regular,injection,endocrine,1,0,44300,0.94
+P011,Bupivacaine,injection,anesthesia,1,1,194600,4.253
+P012,Azithromycin,tablet,anti-infective,0,1,10800,0.174
+P013,Sertraline,tablet,central nervous system,0,0,248100,0.274
+P014,Clopidogrel,tablet,cardiovascular,0,1,20200,0.369
+P015,Pantoprazole,injection,gastrointestinal,1,0,54900,1.249
+P016,Epinephrine,injection,cardiovascular,1,1,40800,1.053
+P017,Propofol,injection,anesthesia,1,1,41600,1.763
+P018,Ondansetron,injection,gastrointestinal,1,0,31300,1.071
+P019,Dextrose 5%,injection,fluids,1,0,53400,3.837
+P020,Sodium chloride 0.9%,injection,fluids,1,0,80700,1.236
+P021,Cyclophosphamide,injection,oncology,1,1,91900,1.868
+P022,Albuterol,inhaler,respiratory,0,0,143000,0.552
+P023,Amiodarone,injection,cardiovascular,1,1,251500,3.958
+P024,Glipizide,tablet,endocrine,0,0,57900,0.264
+P025,Midazolam,injection,anesthesia,1,1,121300,2.041
+P026,Meropenem,injection,anti-infective,1,1,55500,0.414
+P027,Ketamine,injection,anesthesia,1,1,13800,1.784
+P028,Dexamethasone,injection,endocrine,1,0,110900,2.567
+P029,Amlodipine,tablet,cardiovascular,0,1,21400,0.844
+P030,Gabapentin,capsule,central nervous system,0,0,39100,0.502
+P031,Heparin,injection,cardiovascular,1,1,83600,0.71
+P032,Metoprolol,tablet,cardiovascular,0,1,37300,0.07
+P033,Trazodone,tablet,central nervous system,0,0,28800,0.087
+P034,Fentanyl citrate,injection,anesthesia,1,1,85000,1.418
+P035,Vincristine,injection,oncology,1,1,124400,1.795
+P036,Prednisone,tablet,endocrine,0,0,36000,0.485
+P037,Metformin,tablet,endocrine,0,0,43800,0.599
+P038,Potassium chloride,injection,fluids,1,0,77100,0.612
+P039,Amoxicillin,capsule,anti-infective,0,1,60000,0.385
+P040,Warfarin,tablet,cardiovascular,0,1,46800,0.753
+P041,Ibuprofen,tablet,analgesic,0,0,235700,0.274
+P042,Cisplatin,injection,oncology,1,1,45200,0.223
+P043,Doxycycline,capsule,anti-infective,0,1,54000,0.26
+P044,Levetiracetam,injection,central nervous system,1,0,10600,1.7
+P045,Sulfamethoxazole-trimethoprim,tablet,anti-infective,0,1,96100,0.204
+P046,Furosemide,injection,cardiovascular,1,1,44400,0.623
+P047,Lorazepam,injection,central nervous system,1,0,110200,0.401
+P048,Omeprazole,capsule,gastrointestinal,0,0,46600,1.752
+P049,Vancomycin,injection,anti-infective,1,1,62400,1.963
+P050,Lidocaine,injection,anesthesia,1,1,53200,0.528
+P051,Fluorouracil,injection,oncology,1,1,58300,1.869
+P052,Losartan,tablet,cardiovascular,0,1,26400,0.483
+P053,Magnesium sulfate,injection,fluids,1,0,162100,3.176
+P054,Atorvastatin,tablet,cardiovascular,0,1,16900,0.169
+P055,Ciprofloxacin,tablet,anti-infective,0,1,16500,0.867
+P056,Sodium bicarbonate,injection,fluids,1,0,97600,2.369
+P057,Piperacillin-tazobactam,injection,anti-infective,1,1,29700,0.531
+P058,Ceftriaxone,injection,anti-infective,1,1,63700,1.463
+P059,Ipratropium,inhaler,respiratory,0,0,30200,0.412
